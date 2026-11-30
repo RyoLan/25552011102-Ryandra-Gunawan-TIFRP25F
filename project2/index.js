@@ -6,6 +6,18 @@ const PORT = process.env.PORT || 3001;
 
 app.use(express.json());
 
+// izinkan API dipanggil dari browser (misalnya Hoppscotch atau halaman Project 1)
+app.use((req, res, next) => {
+  res.header("Access-Control-Allow-Origin", "*");
+  res.header("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS");
+  res.header("Access-Control-Allow-Headers", "Content-Type");
+  res.header("Access-Control-Allow-Private-Network", "true");
+  if (req.method === "OPTIONS") {
+    return res.sendStatus(204);
+  }
+  next();
+});
+
 app.get("/", (req, res) => {
   res.json({ message: "API Kopi Senja jalan. Coba buka /api/info" });
 });

@@ -113,18 +113,17 @@ Data disimpan di memori (array di `data.js`), jadi perubahan hilang saat server 
 
 ![GET 404](screenshots/api-get-404.jpg)
 
-<!--
-  Tambahkan screenshot Postman untuk POST, PUT, dan DELETE di sini, contoh:
+**POST /api/info** (Postman)
 
-  **POST /api/info**
-  ![POST](screenshots/postman-post.png)
+![POST](screenshots/postman-post.jpg)
 
-  **PUT /api/info/7**
-  ![PUT](screenshots/postman-put.png)
+**PUT /api/info/7** (Postman)
 
-  **DELETE /api/info/7**
-  ![DELETE](screenshots/postman-delete.png)
--->
+![PUT](screenshots/postman-put.jpg)
+
+**DELETE /api/info/7** (Postman)
+
+![DELETE](screenshots/postman-delete.jpg)
 
 ---
 
