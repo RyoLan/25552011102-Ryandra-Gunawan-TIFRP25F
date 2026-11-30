@@ -1,0 +1,42 @@
+.bg-kopi {
+  background-color: #4b2e1e;
+}
+
+.hero {
+  min-height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+              url("../img/hero.jpg") center / cover no-repeat;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto;
+}
+
+.detail-img {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+}
